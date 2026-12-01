@@ -1,0 +1,6 @@
+{
+  "name": "Workspace — Computer Engineering Project & Dependency Manager",
+  "description": "Academic project, research, and prototype management workspace for Computer Engineering teams with Kanban tracking, directed dependency graphs, topological sorting, and progress reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
